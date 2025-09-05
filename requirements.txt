@@ -1,0 +1,12 @@
+# requirements.txt for RAG pipeline
+streamlit
+faiss-cpu
+ollama
+openai
+transformers
+sentence-transformers
+PyPDF2
+python-dotenv
+numpy
+pandas
+requests
